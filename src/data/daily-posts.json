@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-05",
+      "bookId": "book02",
+      "patternIndex": 3,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book02.jpg",
+      "caption": "キャンプシーズン到来！今年こそ釣りとキャンプを同時に楽しみませんか？⛺🎣\n軽バン1台でできる最高のアウトドアスタイルをご紹介します。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#キャンプ好き",
+        "#車中泊",
+        "#釣りキャンプ",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-04",
       "bookId": "book35",
       "patternIndex": 3,
@@ -822,20 +836,6 @@
         "#ポータブル電源",
         "#釣りキャンプ",
         "#アウトドア",
-        "#kindle本",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-05",
-      "bookId": "book23",
-      "patternIndex": 3,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book23.jpg",
-      "caption": "夏休みに子どもと釣りはいかがですか？👨‍👧\n全国の子連れ向け釣り場ガイド付き。\n初めての家族釣行を成功させる一冊です。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#夏休み釣り",
-        "#子連れ釣り",
-        "#ファミリー",
         "#kindle本",
         "#本のとびら"
       ]
