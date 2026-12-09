@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-09",
+      "bookId": "book06",
+      "patternIndex": 3,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book06.jpg",
+      "caption": "毎日遅くまで働くあなたへ🍳\n帰宅後の夕食準備にかける時間、20分に減らしませんか？\n体と財布にやさしい一人暮らし飯の本です。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#時短料理",
+        "#一人暮らし",
+        "#夜ごはん",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "bookId": "book05",
       "patternIndex": 3,
@@ -822,20 +836,6 @@
         "#プラヅノ",
         "#ヤリイカ釣り",
         "#夜釣り",
-        "#電子書籍",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-09",
-      "bookId": "book31",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book31.jpg",
-      "caption": "タイラバでマダイを釣りたい方のための完全入門書🎣\nタックル選びからフォールで乗せる技術まで、初心者が確実に上達できる内容です。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#タイラバ",
-        "#マダイ",
-        "#乗合船",
         "#電子書籍",
         "#本のとびら"
       ]
