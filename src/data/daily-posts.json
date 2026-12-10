@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-10",
+      "bookId": "book10",
+      "patternIndex": 3,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book10.jpg",
+      "caption": "春エギングのシーズン到来！🦑\n大型アオリイカを狙うなら、この時期が最大のチャンスです。\n釣れるシャクリ方の基本、ちゃんと学んでいますか？\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#春エギング",
+        "#アオリイカ",
+        "#エギング入門",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-09",
       "bookId": "book06",
       "patternIndex": 3,
@@ -823,20 +837,6 @@
         "#コレステロール改善",
         "#血糖値対策",
         "#kindle本",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-10",
-      "bookId": "book36",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book36.jpg",
-      "caption": "夜の海に集魚灯が灯ると、スルメイカ・ヤリイカが一斉に浮いてくる🦑\nプラヅノの選び方・仕掛けの作り方・電動リールの使い方を初心者向けに解説。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#プラヅノ",
-        "#ヤリイカ釣り",
-        "#夜釣り",
-        "#電子書籍",
         "#本のとびら"
       ]
     }
