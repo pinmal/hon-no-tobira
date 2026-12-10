@@ -684,7 +684,7 @@ export const books: Book[] = [
     asin: 'B0GYSSXVQL',
     price: null,
     cover: '/covers/book19.jpg',
-    description: 'コンビニを「悪」と思うのをやめたら、食事が楽になった。帰宅22時のPMがコンビニ週4日のまま、食事の罪悪感をゼロにした思考法と選び方。',
+    description: 'コンビニを「悪」と思うのをやめたら、食事が楽になった。帰宅22時のPMがつづる、食事の罪悪感を軽くする考え方とコンビニでの選び方。',
     tableOfContents: [
       'まえがき',
       '第1章 そもそも「コンビニ飯＝悪」は本当か',
