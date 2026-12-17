@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-17",
+      "bookId": "book36",
+      "patternIndex": 1,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book36.jpg",
+      "caption": "夜の海に集魚灯が灯ると、スルメイカ・ヤリイカが一斉に浮いてくる🦑\nプラヅノの選び方・仕掛けの作り方・電動リールの使い方を初心者向けに解説。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#プラヅノ",
+        "#ヤリイカ釣り",
+        "#夜釣り",
+        "#電子書籍",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-16",
       "bookId": "book28",
       "patternIndex": 0,
@@ -822,20 +836,6 @@
         "#柴犬好き",
         "#犬のいる生活",
         "#ペット",
-        "#電子書籍",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-16",
-      "bookId": "book03",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book03.jpg",
-      "caption": "ダッチオーブン不要！最小限の道具で焚き火料理が楽しめます🔥\n基本の火起こしから本格レシピまで、キャンプ飯のレベルが一気に上がる一冊です。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#キャンプごはん",
-        "#焚き火",
-        "#キャンプ料理",
         "#電子書籍",
         "#本のとびら"
       ]
