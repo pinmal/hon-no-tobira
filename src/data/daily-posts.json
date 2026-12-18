@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-18",
+      "bookId": "book37",
+      "patternIndex": 0,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book37.jpg",
+      "caption": "健康診断でコレステロールや血糖値が引っかかったけど、忙しくて食事を変える余裕がない…という方へ🩺\n帰宅22時・コンビニ生活でも続けられる「食事設計」の実践方法を解説しています。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#健康診断対策",
+        "#コレステロール改善",
+        "#血糖値対策",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "bookId": "book36",
       "patternIndex": 1,
@@ -823,20 +837,6 @@
         "#プランター栽培",
         "#ベランダ菜園",
         "#kindle本",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-17",
-      "bookId": "book04",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book04.jpg",
-      "caption": "柴犬との暮らしをもっと楽しくしたいなら、この一冊が役立ちます🐕\n性格の特徴・効果的なしつけ方・健康管理のコツまで体系的に学べます。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#柴犬好き",
-        "#犬のいる生活",
-        "#ペット",
-        "#電子書籍",
         "#本のとびら"
       ]
     }
