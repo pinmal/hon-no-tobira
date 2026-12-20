@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-20",
+      "bookId": "book35",
+      "patternIndex": 0,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book35.jpg",
+      "caption": "タコ釣りに行ったけどアタリがよくわからなくて…という方へ🐙\n堤防・テトラから始める初心者のためのマダコ攻略バイブルです。\nアタリの取り方・タコエギ選び・さばき方まで解説しています。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#タコ釣り初心者",
+        "#マダコ",
+        "#堤防釣り",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "bookId": "book38",
       "patternIndex": 0,
@@ -822,20 +836,6 @@
         "#エギング初心者",
         "#アオリイカ",
         "#エギング",
-        "#kindle本",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-19",
-      "bookId": "book06",
-      "patternIndex": 0,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book06.jpg",
-      "caption": "帰宅が遅くて自炊できない…でも外食・コンビニ続きは体に悪い気がする。\nそんなジレンマを解決する時短レシピ集です🍳\n帰宅後20分以内で作れます。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#時短料理",
-        "#一人暮らし飯",
-        "#自炊",
         "#kindle本",
         "#本のとびら"
       ]
