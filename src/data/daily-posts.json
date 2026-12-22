@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-22",
+      "bookId": "book02",
+      "patternIndex": 0,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book02.jpg",
+      "caption": "車中泊しながら釣りもキャンプもしたい…でも何を揃えたらいいかわからない。\nそんな方のための入門書です🚐🎣\n軽バン1台で充実した釣りキャンプを始めるリアルな方法を解説しています。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#車中泊",
+        "#釣りキャンプ",
+        "#軽バン",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-21",
       "bookId": "book01",
       "patternIndex": 0,
@@ -822,20 +836,6 @@
         "#子連れ釣り",
         "#ファミリー釣り",
         "#釣り初心者",
-        "#kindle本",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-21",
-      "bookId": "book13",
-      "patternIndex": 0,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book13.jpg",
-      "caption": "平日の夕食準備、毎日ゼロから作るのが正直しんどい…という方へ🍱\n週末2時間の作り置きで平日を楽に乗り切る方法をまとめた60レシピ集です。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#作り置き",
-        "#時短料理",
-        "#週末料理",
         "#kindle本",
         "#本のとびら"
       ]
