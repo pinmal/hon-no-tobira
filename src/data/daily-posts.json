@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-25",
+      "bookId": "book05",
+      "patternIndex": 0,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book05.jpg",
+      "caption": "家庭菜園に挑戦したけど、うまく育てられなかった…そんな経験はありませんか？🌱\nベランダのプランターで成功するコツを季節別に解説しています。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#家庭菜園",
+        "#プランター栽培",
+        "#ベランダ菜園",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-24",
       "bookId": "book04",
       "patternIndex": 1,
@@ -822,20 +836,6 @@
         "#親子クッキング",
         "#釣り飯",
         "#家族アウトドア",
-        "#電子書籍",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-24",
-      "bookId": "book26",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book26.jpg",
-      "caption": "砂浜からヒラメ・マゴチが釣れるようになる完全入門書🏖️\n離岸流の見つけ方・ルアーの選び方・地形の読み方を体系的に学べます。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#サーフルアー",
-        "#ヒラメ",
-        "#マゴチ",
         "#電子書籍",
         "#本のとびら"
       ]
