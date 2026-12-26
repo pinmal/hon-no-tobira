@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-26",
+      "bookId": "book06",
+      "patternIndex": 0,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book06.jpg",
+      "caption": "帰宅が遅くて自炊できない…でも外食・コンビニ続きは体に悪い気がする。\nそんなジレンマを解決する時短レシピ集です🍳\n帰宅後20分以内で作れます。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#時短料理",
+        "#一人暮らし飯",
+        "#自炊",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-25",
       "bookId": "book05",
       "patternIndex": 0,
@@ -823,20 +837,6 @@
         "#マダイ狙い",
         "#船釣り入門",
         "#kindle",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-25",
-      "bookId": "book28",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book28.jpg",
-      "caption": "釣れた魚を親子で調理する30レシピ集です👨‍👧🐟\n「子どもでもできる安全な手順」を丁寧に解説。\n釣りから食卓まで、家族で楽しい思い出を作れます。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#親子クッキング",
-        "#釣り飯",
-        "#家族アウトドア",
-        "#電子書籍",
         "#本のとびら"
       ]
     }
