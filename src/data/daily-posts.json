@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-28",
+      "bookId": "book13",
+      "patternIndex": 0,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book13.jpg",
+      "caption": "平日の夕食準備、毎日ゼロから作るのが正直しんどい…という方へ🍱\n週末2時間の作り置きで平日を楽に乗り切る方法をまとめた60レシピ集です。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#作り置き",
+        "#時短料理",
+        "#週末料理",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-27",
       "bookId": "book10",
       "patternIndex": 0,
@@ -823,20 +837,6 @@
         "#血糖値改善",
         "#食事改善",
         "#電子書籍",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-27",
-      "bookId": "book36",
-      "patternIndex": 2,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book36.jpg",
-      "caption": "夜焚きイカ釣行90回超の磯崎健太が教える、集魚灯の下でスルメイカ・ヤリイカを連発するコツ🦑\n「なぜ集魚灯に近い方が釣れるのか」の理由から実釣テクニックまで詳しく解説しています。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#夜焚きイカ釣り",
-        "#スルメイカ",
-        "#ヤリイカ",
-        "#kindle",
         "#本のとびら"
       ]
     }
