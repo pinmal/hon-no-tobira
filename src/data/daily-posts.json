@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-29",
+      "bookId": "book23",
+      "patternIndex": 0,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book23.jpg",
+      "caption": "子どもを連れて釣りに行きたいけど、どこに行けばいいか・安全なのかが心配…という親御さんへ👨‍👧\n子どもが「また行きたい！」と言う釣行の秘訣をまとめた全国ガイドです。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#子連れ釣り",
+        "#ファミリー釣り",
+        "#釣り初心者",
+        "#kindle本",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-28",
       "bookId": "book13",
       "patternIndex": 0,
@@ -822,20 +836,6 @@
         "#トイプードル",
         "#涙やけ",
         "#分離不安",
-        "#電子書籍",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-28",
-      "bookId": "book37",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book37.jpg",
-      "caption": "コレステロール・血糖値を食事で改善したい方へ🩺\n無理な制限なし・コンビニ食でも実践できる「食事設計」の考え方が身につきます。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#コレステロール",
-        "#血糖値改善",
-        "#食事改善",
         "#電子書籍",
         "#本のとびら"
       ]
