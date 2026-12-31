@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2026-12-31",
+      "bookId": "book26",
+      "patternIndex": 1,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book26.jpg",
+      "caption": "砂浜からヒラメ・マゴチが釣れるようになる完全入門書🏖️\n離岸流の見つけ方・ルアーの選び方・地形の読み方を体系的に学べます。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#サーフルアー",
+        "#ヒラメ",
+        "#マゴチ",
+        "#電子書籍",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-30",
       "bookId": "book25",
       "patternIndex": 1,
@@ -822,20 +836,6 @@
         "#魚料理レシピ",
         "#堤防釣り",
         "#釣り飯",
-        "#電子書籍",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-30",
-      "bookId": "book35",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book35.jpg",
-      "caption": "夏のマダコを堤防から釣りたい方へ🐙\nアタリの感覚・タコエギの選び方・釣れる時期と場所・自宅での下処理まで、完全入門ガイドです。\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#タコ釣り",
-        "#マダコ",
-        "#夏の釣り",
         "#電子書籍",
         "#本のとびら"
       ]
