@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2027-01-01",
+      "bookId": "book28",
+      "patternIndex": 1,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book28.jpg",
+      "caption": "釣れた魚を親子で調理する30レシピ集です👨‍👧🐟\n「子どもでもできる安全な手順」を丁寧に解説。\n釣りから食卓まで、家族で楽しい思い出を作れます。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#親子クッキング",
+        "#釣り飯",
+        "#家族アウトドア",
+        "#電子書籍",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2026-12-31",
       "bookId": "book26",
       "patternIndex": 1,
@@ -822,20 +836,6 @@
         "#車中泊",
         "#キャンプ飯",
         "#釣りキャンプ",
-        "#電子書籍",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-10-31",
-      "bookId": "book01",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book01.jpg",
-      "caption": "釣れた魚を全部おいしく食べたい方へ📖\nさばき方・煮物・揚げ物・保存法まで網羅した一冊です🐟\n「捨てていた部分がご馳走に変わる」体験ができます。\n▶ プロフィールリンクからどうぞ",
-      "hashtags": [
-        "#魚料理レシピ",
-        "#堤防釣り",
-        "#釣り飯",
         "#電子書籍",
         "#本のとびら"
       ]
