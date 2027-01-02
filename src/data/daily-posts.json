@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "date": "2027-01-02",
+      "bookId": "book31",
+      "patternIndex": 1,
+      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book31.jpg",
+      "caption": "タイラバでマダイを釣りたい方のための完全入門書🎣\nタックル選びからフォールで乗せる技術まで、初心者が確実に上達できる内容です。\n▶ プロフィールリンクから📖",
+      "hashtags": [
+        "#タイラバ",
+        "#マダイ",
+        "#乗合船",
+        "#電子書籍",
+        "#本のとびら"
+      ]
+    },
+    {
       "date": "2027-01-01",
       "bookId": "book28",
       "patternIndex": 1,
@@ -823,20 +837,6 @@
         "#焚き火料理",
         "#アウトドア",
         "#kindle",
-        "#本のとびら"
-      ]
-    },
-    {
-      "date": "2026-11-01",
-      "bookId": "book02",
-      "patternIndex": 1,
-      "imageUrl": "https://raw.githubusercontent.com/pinmal/hon-no-tobira/main/public/covers/book02.jpg",
-      "caption": "軽バン1台で釣りとキャンプを両立する方法、知りたくありませんか？\n装備の選び方・車中泊の快適術・釣り場選びまでセットで学べる一冊です⛺🎣\n▶ プロフィールリンクから📖",
-      "hashtags": [
-        "#車中泊",
-        "#キャンプ飯",
-        "#釣りキャンプ",
-        "#電子書籍",
         "#本のとびら"
       ]
     }
